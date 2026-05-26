@@ -1,0 +1,77 @@
+{
+    "A1": {
+        "packages_delivered": 4,
+        "total_distance": 75.83,
+        "efficiency": 18.96,
+        "delays_minutes": [
+            [
+                "P2",
+                4
+            ],
+            [
+                "P4",
+                1
+            ],
+            [
+                "P6",
+                4
+            ],
+            [
+                "P10",
+                1
+            ]
+        ]
+    },
+    "A2": {
+        "packages_delivered": 1,
+        "total_distance": 31.36,
+        "efficiency": 31.36,
+        "delays_minutes": [
+            [
+                "P9",
+                4
+            ]
+        ]
+    },
+    "A3": {
+        "packages_delivered": 7,
+        "total_distance": 180.99,
+        "efficiency": 25.86,
+        "delays_minutes": [
+            [
+                "P1",
+                4
+            ],
+            [
+                "P3",
+                2
+            ],
+            [
+                "P5",
+                4
+            ],
+            [
+                "P7",
+                5
+            ],
+            [
+                "P8",
+                3
+            ],
+            [
+                "P11",
+                0
+            ],
+            [
+                "P12",
+                3
+            ]
+        ]
+    },
+    "A4": {
+        "packages_delivered": 0,
+        "total_distance": 0.0,
+        "efficiency": 0.0
+    },
+    "best_agent": "A1"
+}
